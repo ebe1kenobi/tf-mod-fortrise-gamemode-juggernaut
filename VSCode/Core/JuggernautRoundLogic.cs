@@ -304,6 +304,10 @@ namespace TFModFortRiseJuggernaut
               Session.GetPlayerInventory(i), Session.GetSpawnHatState(i), false, false, true);
           player.Flash((int)SPAWN_GUARD);
           level.Add(player);
+          // Le jeu ne lance le compte a rebours de l'etiquette du nom qu'a l'intro de la
+          // manche (VersusStart) : sans cet appel, un archer recree en pleine manche
+          // garde son nom au-dessus de la tete jusqu'a la fin.
+          player.Indicator?.OnIntroStart(true);
 
           // Un Juggernaut mort avec la couronne - tue par une fleche partie avant sa
           // chute, par exemple - revient avec ses pouvoirs.
