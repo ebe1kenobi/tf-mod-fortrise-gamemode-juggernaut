@@ -1,0 +1,13 @@
+{
+  "name": "Juggernaut",
+  "version": "1.1.0",
+  "author": "ebe1.kenobi",
+  "description": "Versus mode: the first kill crowns the Juggernaut, with a shield that recharges and a quiver that never runs dry. Kill the Juggernaut to take the crown. Only kills made as the Juggernaut score; first to the goal wins the round. Everyone respawns after two seconds.",
+  "dll": "TFModFortRiseJuggernaut.dll",
+  "dependencies": [
+    {
+      "name": "FortRise",
+      "version": "5.3.3"
+    }
+  ]
+}
